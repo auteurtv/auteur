@@ -33,15 +33,22 @@ Auteur has no account of its own, no analytics, no crash reporting and no ads. I
 - Tokens for Trakt, Jellyfin, Emby or Plex: in the app's private storage, **not** in backups.
 - Backups: a file in Download, only when you make one.
 - While you use the phone features (remote, typing, wallpaper, backup), the TV runs a small web page on your home network, reachable with a one-time code from the QR. It stops when you close it.
-- The same while you set up the Home button from a computer: the page gives the one line to paste, which downloads Android's official tools from Google (dl.google.com) on your computer and grants Auteur the permissions below. Nothing else is sent anywhere.
+- The same while you set up the Home button, from an Android phone or a computer. On the phone, the page's button opens Auteur Attiva (below). On a computer, the page gives the one line to paste, which downloads Android's official tools from Google (dl.google.com) on your computer and grants Auteur the permissions below. Nothing else is sent anywhere.
 
 ## Permissions
 
 - **Accessibility service**: to bring Auteur back when the system's home opens (Home button, standby), to show notices over other apps and to cover the system screensaver. It looks only at which app is in front; the one screen it reads is the system's App info page, when you ask Auteur to force-stop an app or clear its cache, to select the right button for you.
-- **Secure settings** (granted once from a computer, on Fire TV and optionally elsewhere): to switch its own accessibility service on, and back on after a system update; to turn ADB debugging off again when you ask.
+- **Secure settings** (granted once from an Android phone or a computer, on Fire TV and optionally elsewhere): to switch its own accessibility service on, and back on after a system update; to turn ADB debugging off again when you ask.
 - **TV listings** (optional): to read other apps' "continue watching" (Watch Next).
 - **Notifications access** (optional): to show other apps' notifications and what's playing.
 - **Location** (optional): only to read the Wi-Fi network's name in Settings → Connection.
 - **Pictures** (optional): your own wallpapers.
 - **Bluetooth**: to list and connect headphones.
+- **System settings**: to change when the screensaver starts (Settings → Screensaver → Starts after) and, on touch screens, the brightness.
 - **Install packages**: to install its own updates, after you confirm.
+
+## Auteur Attiva (the phone app)
+
+- It connects only to your TV, at the address in the page's link, and only on your home network (private addresses). The TV asks you to allow it (*Allow USB debugging?*).
+- On the TV it runs only the commands that give Auteur the permissions above, then it disconnects.
+- It keeps its own key, the one the TV allows, in its private storage on the phone. No account, no analytics: nothing is sent anywhere else. You download it from this repository's releases on GitHub.

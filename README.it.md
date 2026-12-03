@@ -31,7 +31,8 @@ Sport e TV sono facoltativi: se non li scegli nella configurazione iniziale non 
 2. **Downloader.** Dall'Appstore installa *Downloader* (gratis). Poi Impostazioni → La mia Fire TV → Opzioni sviluppatore → *Installa app sconosciute* → Downloader: **ON**.
 3. **Auteur.** Apri Downloader, scrivi il codice **`8172707`** e premi Vai: Auteur si scarica. Premi *Installa*, poi *Apri*. Al posto del codice va bene anche l'indirizzo `auteurtv.github.io/auteur`.
 4. **Configurazione.** Auteur ti guida: permessi (rispondi *Consenti*), i servizi che hai e, solo se ti interessano, sport (campionati, squadra) e TV.
-5. **Tasto Home (una volta sola).** Su Fire TV il servizio che riporta ad Auteur si attiva da un computer o da un telefono Android sulla stessa rete Wi-Fi. Auteur mostra un indirizzo: aprilo nel browser del computer e incolla la riga che ti dà (Terminale su Mac, PowerShell su Windows). Sulla TV accetta *Consentire debug USB?* con *Consenti sempre*. Fatto: alla fine Auteur ti propone di spegnere di nuovo il debug.
+5. **Tasto Home (una volta sola).** Su Fire TV il servizio che riporta ad Auteur si attiva con un telefono Android (o un computer) sulla stessa rete Wi-Fi. Auteur ti fa accendere *Debug ADB* e mostra un QR: inquadralo con la fotocamera del telefono e tocca **Attiva con questo telefono**. La prima volta il telefono scarica [Auteur Attiva](https://github.com/auteurtv/auteur/releases/download/attiva/AuteurAttiva.apk), un'app gratuita che fa tutto da sola. Quando la TV chiede *Consentire debug USB?*, scegli *Consenti*. Fatto: alla fine Auteur ti propone di spegnere di nuovo il debug.
+   - Senza telefono Android: apri nel browser del computer l'indirizzo che mostra Auteur e incolla la riga che ti dà (Terminale su Mac, PowerShell su Windows).
 
 Senza il passo 5 Auteur funziona lo stesso: si apre come una normale app da *Le tue app*.
 
@@ -41,7 +42,7 @@ Senza il passo 5 Auteur funziona lo stesso: si apre come una normale app da *Le 
 2. In Downloader scrivi il codice **`8172707`** (oppure l'indirizzo `auteurtv.github.io/auteur`), installa e apri Auteur.
 3. Segui la configurazione. Il tasto Home:
    - sui box Android TV basta scegliere Auteur come **home predefinita** (lo chiede Auteur);
-   - su Google TV attiva il **servizio di Auteur** in Accessibilità. Su Android 13 e successivi prima apri Info app di Auteur → ⋮ → *Consenti impostazioni con restrizioni*. Oppure usa la pagina dal computer, come su Fire TV.
+   - su Google TV attiva il **servizio di Auteur** in Accessibilità. Su Android 13 e successivi prima apri Info app di Auteur → ⋮ → *Consenti impostazioni con restrizioni*. Oppure usa la pagina col telefono Android o col computer, come su Fire TV.
 
 ## Aggiornamenti
 

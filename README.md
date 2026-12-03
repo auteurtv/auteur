@@ -31,7 +31,8 @@ Sport and TV are optional: if you don't choose them in the setup they appear now
 2. **Downloader.** Install *Downloader* (free) from the Appstore. Then Settings → My Fire TV → Developer Options → *Install unknown apps* → Downloader: **ON**.
 3. **Auteur.** Open Downloader, type the code **`8172707`** and press Go: Auteur downloads. Press *Install*, then *Open*. The address `auteurtv.github.io/auteur` works too, instead of the code.
 4. **Setup.** Auteur guides you: permissions (answer *Allow*), the services you have and, only if you want them, sport (leagues, team) and TV.
-5. **Home button (just once).** On Fire TV the service that brings you back to Auteur is switched on from a computer or an Android phone on the same Wi-Fi. Auteur shows an address: open it in the computer's browser and paste the line it gives you (Terminal on a Mac, PowerShell on Windows). On the TV accept *Allow USB debugging?* with *Always allow*. Done: at the end Auteur offers to turn debugging off again.
+5. **Home button (just once).** On Fire TV the service that brings you back to Auteur is switched on with an Android phone (or a computer) on the same Wi-Fi. Auteur has you turn on *ADB debugging* and shows a QR code: scan it with the phone's camera and tap **Activate with this phone**. The first time the phone downloads [Auteur Attiva](https://github.com/auteurtv/auteur/releases/download/attiva/AuteurAttiva.apk), a free app that does it all. When the TV asks *Allow USB debugging?*, choose *Allow*. Done: at the end Auteur offers to turn debugging off again.
+   - Without an Android phone: open the address Auteur shows in a computer's browser and paste the line it gives you (Terminal on a Mac, PowerShell on Windows).
 
 Without step 5 Auteur still works: it opens like a normal app from *Your Apps*.
 
@@ -41,7 +42,7 @@ Without step 5 Auteur still works: it opens like a normal app from *Your Apps*.
 2. In Downloader type the code **`8172707`** (or the address `auteurtv.github.io/auteur`), install and open Auteur.
 3. Follow the setup. The Home button:
    - on Android TV boxes, choose Auteur as the **default home** (Auteur asks);
-   - on Google TV switch on **Auteur's service** in Accessibility. On Android 13 and later first open Auteur's App info → ⋮ → *Allow restricted settings*. Or use the page from a computer, as on Fire TV.
+   - on Google TV switch on **Auteur's service** in Accessibility. On Android 13 and later first open Auteur's App info → ⋮ → *Allow restricted settings*. Or use the page with an Android phone or a computer, as on Fire TV.
 
 ## Updates
 
