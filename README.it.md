@@ -29,7 +29,7 @@ Sport e TV sono facoltativi: se non li scegli nella configurazione iniziale non 
 
 1. **Opzioni sviluppatore.** Impostazioni → La mia Fire TV → Informazioni: premi 7 volte sul nome della Fire TV. Torna indietro: compare *Opzioni sviluppatore*.
 2. **Downloader.** Dall'Appstore installa *Downloader* (gratis). Poi Impostazioni → La mia Fire TV → Opzioni sviluppatore → *Installa app sconosciute* → Downloader: **ON**.
-3. **Auteur.** Apri Downloader, scrivi **`auteurtv.github.io/auteur`** e premi Vai: Auteur si scarica. Premi *Installa*, poi *Apri*.
+3. **Auteur.** Apri Downloader, scrivi il codice **`8172707`** e premi Vai: Auteur si scarica. Premi *Installa*, poi *Apri*. Al posto del codice va bene anche l'indirizzo `auteurtv.github.io/auteur`.
 4. **Configurazione.** Auteur ti guida: permessi (rispondi *Consenti*), i servizi che hai e, solo se ti interessano, sport (campionati, squadra) e TV.
 5. **Tasto Home (una volta sola).** Su Fire TV il servizio che riporta ad Auteur si attiva da un computer o da un telefono Android sulla stessa rete Wi-Fi. Auteur mostra un indirizzo: aprilo nel browser del computer e incolla la riga che ti dà (Terminale su Mac, PowerShell su Windows). Sulla TV accetta *Consentire debug USB?* con *Consenti sempre*. Fatto: alla fine Auteur ti propone di spegnere di nuovo il debug.
 
@@ -38,7 +38,7 @@ Senza il passo 5 Auteur funziona lo stesso: si apre come una normale app da *Le 
 ## Installazione su Google TV e Android TV
 
 1. Dal Play Store installa *Downloader* e consenti a Downloader di installare app sconosciute (Impostazioni → Sistema → … → *Installa app sconosciute*).
-2. In Downloader apri **`auteurtv.github.io/auteur`**, installa e apri Auteur.
+2. In Downloader scrivi il codice **`8172707`** (oppure l'indirizzo `auteurtv.github.io/auteur`), installa e apri Auteur.
 3. Segui la configurazione. Il tasto Home:
    - sui box Android TV basta scegliere Auteur come **home predefinita** (lo chiede Auteur);
    - su Google TV attiva il **servizio di Auteur** in Accessibilità. Su Android 13 e successivi prima apri Info app di Auteur → ⋮ → *Consenti impostazioni con restrizioni*. Oppure usa la pagina dal computer, come su Fire TV.
