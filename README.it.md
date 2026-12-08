@@ -14,7 +14,7 @@ Una home per Fire TV e Google TV / Android TV. Mette davanti quello che guardi: 
 - **Film e Serie TV**: una riga "Popolari su …" per ogni servizio che hai; OK apre il titolo direttamente nell'app del servizio.
 - **TV** (in Italia): la guida dei canali che guardi, aperti in RaiPlay, Mediaset Infinity o NOW.
 - **Sport**: le partite di oggi dei tuoi campionati (Serie A, Premier League, LaLiga, Bundesliga, Ligue 1, coppe europee, NBA) e dove si vedono.
-- **Continua a guardare** da Jellyfin, Emby, Plex o Trakt, e dalle app che lo segnalano alla TV.
+- **Continua a guardare** da Jellyfin, Emby, Plex, Trakt o Nuvio, e dalle app che lo segnalano alla TV.
 - **Tasto Home**: da qualsiasi app riporta ad Auteur (premuto due volte, alla home di sistema).
 - Salvaschermo, meteo, notifiche, PIN e modalità bambini, il telefono come telecomando, backup.
 

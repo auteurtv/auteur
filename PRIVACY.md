@@ -24,13 +24,14 @@ Auteur has no account of its own, no analytics, no crash reporting and no ads. I
 | Cinemeta (Stremio) | Only when TMDB is unreachable |
 | Google Play pages | Looking for an app's cover picture |
 | ipwho.is, speed.cloudflare.com | Settings → Connection: public IP and speed test |
+| Nuvio Sync (api.nuvio.tv) | Only if Nuvio is on the TV and you link your Nuvio account: Continue watching and suggestions in For you; the access token stays on the TV |
 | Trakt.tv, your Jellyfin / Emby / Plex server, plex.tv | Only if you link them; the access token stays on the TV |
 | GitHub | Checking for updates |
 
 ## On the TV
 
 - Settings, dock, rows, folders, the services and channels you chose: in the app's private storage.
-- Tokens for Trakt, Jellyfin, Emby or Plex: in the app's private storage, **not** in backups.
+- Tokens for Nuvio, Trakt, Jellyfin, Emby or Plex: in the app's private storage, **not** in backups.
 - Backups: a file in Download, only when you make one.
 - While you use the phone features (remote, typing, wallpaper, backup), the TV runs a small web page on your home network, reachable with a one-time code from the QR. It stops when you close it.
 - The same while you set up the Home button, from an Android phone or a computer. On the phone, the page's button opens Auteur Attiva (below). On a computer, the page gives the one line to paste, which downloads Android's official tools from Google (dl.google.com) on your computer and grants Auteur the permissions below. Nothing else is sent anywhere.

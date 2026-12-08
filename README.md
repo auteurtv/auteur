@@ -14,7 +14,7 @@ A home screen for Fire TV and Google TV / Android TV. It puts what you watch fir
 - **Films and Series**: a "Popular on …" row for each service you have; OK opens the title straight in the service's app.
 - **TV** (in Italy): the guide of the channels you watch, opened in RaiPlay, Mediaset Infinity or NOW.
 - **Sport**: today's matches of your leagues (Serie A, Premier League, LaLiga, Bundesliga, Ligue 1, European cups, NBA) and where to watch them.
-- **Continue watching** from Jellyfin, Emby, Plex or Trakt, and from the apps that report it to the TV.
+- **Continue watching** from Jellyfin, Emby, Plex, Trakt or Nuvio, and from the apps that report it to the TV.
 - **Home button**: from any app it brings you back to Auteur (pressed twice, to the system's home).
 - Screensaver, weather, notifications, PIN and kids mode, the phone as a remote, backup.
 
